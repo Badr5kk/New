@@ -1,0 +1,7 @@
+{
+  "name": "AI Client Finder",
+  "description": "An intelligent application that leverages AI to find potential clients based on your specified niche and location. It provides contact details and strategic insights to help you connect effectively.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
