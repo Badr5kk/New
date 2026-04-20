@@ -1,0 +1,18 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "baseUrl": "./",
+    "strictPropertyInitialization": false,
+    "noImplicitAny": false,
+    "paths": {
+      "@prisma/client": ["../../node_modules/.prisma/client/index"],
+      "@prisma/client/*": ["../../node_modules/.prisma/client/*"],
+      "@ocrousti/types": ["../../packages/shared-types/src"],
+      "@ocrousti/utils": ["../../packages/utils/src"]
+    }
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist", "test"]
+}
